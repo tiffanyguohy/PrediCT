@@ -1,0 +1,18 @@
+# core
+numpy
+pandas
+SimpleITK
+opencv-python-headless
+tqdm
+scikit-learn
+pyarrow
+nibabel
+scipy
+
+torch
+monai
+
+# visualization
+matplotlib
+
+TotalSegmentator

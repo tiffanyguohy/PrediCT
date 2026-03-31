@@ -1,0 +1,11 @@
+/data
+/venv
+/data_processed
+/proposal
+.DS_Store
+
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.db

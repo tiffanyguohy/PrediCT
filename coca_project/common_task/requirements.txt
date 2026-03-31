@@ -1,0 +1,10 @@
+numpy
+pandas
+SimpleITK
+opencv-python-headless
+tqdm
+scikit-learn
+pyarrow
+monai
+torch
+matplotlib
